@@ -54,6 +54,7 @@ def known_urls() -> set[str]:
     docs = yaml.safe_load((DATA / "documents.yaml").read_text()) or {}
     for d in docs.get("documents", []):
         urls.add(norm_url(d["url"]))
+        urls.update(norm_url(u) for u in d.get("alternate_urls", []))
     if (DATA / "citations.jsonl").exists():
         for line in open(DATA / "citations.jsonl"):
             if line.strip():
@@ -188,3 +189,4 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
