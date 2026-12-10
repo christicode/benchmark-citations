@@ -20,13 +20,10 @@
 {"lab": "meta", "url": "https://research.meta.ai/blog/accelerating-scientific-research-in-health-data-science-with-muse-models", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/addressing-third-party-testing-misconfiguration-muse-spark-1-1", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-02", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/bringing-your-muse-to-life", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
-{"lab": "meta", "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-02", "status": "candidate"}
-{"lab": "meta", "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/introducing-muse-spark-meta-model-api", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-02", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/introducing-muse-spark-msl", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-02", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/introducing-muse-voice-transcribe", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/multimodal-intelligence-of-muse-spark-1-2", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-02", "status": "candidate"}
-{"lab": "meta", "url": "https://research.meta.ai/blog/muse-ember-1-1", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/muse-spark-open", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/muse-wonder", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "meta", "url": "https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse", "discovered_from": "https://research.meta.ai/blog/", "first_seen": "2026-11-19", "status": "candidate"}
@@ -37,7 +34,6 @@
 {"lab": "mistral", "url": "https://mistral.ai/news/mistral-medium-3", "discovered_from": "https://mistral.ai/news/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "mistral", "url": "https://mistral.ai/news/mistral-small-3", "discovered_from": "https://mistral.ai/news/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "mistral", "url": "https://mistral.ai/news/mistral-small-3-1", "discovered_from": "https://mistral.ai/news/", "first_seen": "2026-12-08", "status": "candidate"}
-{"lab": "mistral", "url": "https://mistral.ai/news/mistral-small-4", "discovered_from": "https://mistral.ai/news/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "moonshot", "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct", "discovered_from": "hf:moonshotai", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "moonshot", "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking", "discovered_from": "hf:moonshotai", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "moonshot", "url": "https://huggingface.co/moonshotai/Kimi-K2.5", "discovered_from": "hf:moonshotai", "first_seen": "2026-12-08", "status": "candidate"}
@@ -48,11 +44,8 @@
 {"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-5-6-august-update", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-10-30", "status": "candidate"}
 {"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-5-6-preview", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-10-15", "status": "candidate"}
 {"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-6-1-sol", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-11-13", "status": "candidate"}
-{"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-6-2-astra-sol", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-12-08", "status": "candidate"}
-{"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-6-2-chatgpt", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-6-astra", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-11-04", "status": "candidate"}
 {"lab": "openai", "url": "https://deploymentsafety.openai.com/gpt-6-cyber", "discovered_from": "https://deploymentsafety.openai.com/", "first_seen": "2026-12-08", "status": "candidate"}
-{"lab": "openai", "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol", "discovered_from": "https://openai.com/news/", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "qwen", "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B", "discovered_from": "hf:Qwen", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "qwen", "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B", "discovered_from": "hf:Qwen", "first_seen": "2026-12-03", "status": "candidate"}
 {"lab": "qwen", "url": "https://huggingface.co/Qwen/Qwen3.5-27B", "discovered_from": "hf:Qwen", "first_seen": "2026-09-18", "status": "candidate"}
@@ -76,3 +69,4 @@
 {"lab": "xai", "url": "https://x.ai/news/grok-4-fast", "discovered_from": "https://x.ai/news", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "zai", "url": "https://huggingface.co/zai-org/GLM-4.5", "discovered_from": "hf:zai-org", "first_seen": "2026-12-08", "status": "candidate"}
 {"lab": "zai", "url": "https://huggingface.co/zai-org/GLM-4.6", "discovered_from": "hf:zai-org", "first_seen": "2026-12-08", "status": "candidate"}
+

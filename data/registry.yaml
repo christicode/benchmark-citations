@@ -74,7 +74,7 @@ benchmarks:
   - canonical: benchcad
     type: agentic
     domain: professional
-    aliases: ["BenchCAD", "BenchCAD w/ tools", "BenchCAD w/o tools"]
+    aliases: ["BenchCAD", "BenchCAD w/ tools", "BenchCAD w/o tools", "BenchCAD 2.1 Core"]
   - canonical: bfcl
     type: agentic
     domain: computer-use
@@ -335,7 +335,7 @@ benchmarks:
   - canonical: legal-agent-benchmark
     type: agentic
     domain: professional
-    aliases: ["Legal Agent Benchmark", "Harvey LAB", "Harvey LAB (Vals)", "Harvey LAB-AA", "LAB (Vals)", "Harvey's Legal Agent Benchmark", "Harvey LAB v1.1", "Harvey Legal Agent"]
+    aliases: ["Legal Agent Benchmark", "Harvey LAB", "Harvey LAB (Vals)", "Harvey LAB-AA", "LAB (Vals)", "Harvey's Legal Agent Benchmark", "Harvey LAB v1.1", "Harvey Legal Agent", "Harvey LAB-AA v1.1"]
   - canonical: livecodebench
     type: chat
     domain: coding
@@ -596,7 +596,7 @@ benchmarks:
     display: "Terminal-Bench 3.0+"
     heatmap_group: terminal-bench
     heatmap_group_display: "terminal-bench"
-    aliases: ["Terminal-Bench 3", "Terminal-Bench 3.0", "Terminal-Bench v3.0", "Terminal Bench 3.0", "Terminal-bench 3.0", "Terminal Bench v3.0", "Terminal-Bench v3", "TerminalBench 3.0", "TerminalBench 3", "Terminal-Bench 3.1", "Terminal Bench 3.1", "Terminal-bench 3.1", "Terminal-Bench 4", "Terminal-Bench 4.0", "Terminal Bench 4.0", "Terminal-bench 4.0", "Terminal Bench 4", "Terminal-Bench v4.0", "Terminal Bench v4.0", "Terminal-Bench v4", "TerminalBench 4.0", "TerminalBench 4", "FrontierBench", "FrontierBench v0.1", "Frontier-Bench", "Frontier-Bench v0.1", "FrontierBench 0.1", "Terminal-Bench 4.0 (AA)"]
+    aliases: ["Terminal-Bench 3", "Terminal-Bench 3.0", "Terminal-Bench v3.0", "Terminal Bench 3.0", "Terminal-bench 3.0", "Terminal Bench v3.0", "Terminal-Bench v3", "TerminalBench 3.0", "TerminalBench 3", "Terminal-Bench 3.1", "Terminal Bench 3.1", "Terminal-bench 3.1", "Terminal-Bench 4", "Terminal-Bench 4.0", "Terminal Bench 4.0", "Terminal-bench 4.0", "Terminal Bench 4", "Terminal-Bench v4.0", "Terminal Bench v4.0", "Terminal-Bench v4", "TerminalBench 4.0", "TerminalBench 4", "FrontierBench", "FrontierBench v0.1", "Frontier-Bench", "Frontier-Bench v0.1", "FrontierBench 0.1", "Terminal-Bench 4.0 (AA)", "Terminal-Bench 4.1-AA"]
     collision: "'Terminal-Bench 3 and higher' bucket = TB 3.0, 3.x AND 4.0+. Terminal-Bench is
       Harbor-NATIVE (Harbor is its harness), so this is on Harbor / native too (bridged to
       terminal-bench in sync_harbor.py) even though registry.json pins the terminal-bench name at 2.0.
@@ -1472,7 +1472,7 @@ benchmarks:
   - canonical: aa-intelligence-index
     type: chat
     domain: knowledge
-    aliases: ["AA Intelligence Index", "Artificial Analysis Intelligence Index", "AA Intelligence", "AA Index v4.1", "AA Index v5.0", "Artificial Analysis Index"]
+    aliases: ["AA Intelligence Index", "Artificial Analysis Intelligence Index", "AA Intelligence", "AA Index v4.1", "AA Index v5.0", "Artificial Analysis Index", "Artificial Analysis Intelligence Index v5.0.1", "Artificial Analysis Intelligence Index v5.0.2"]
     notes: "Artificial Analysis composite 'intelligence' index (~9 benchmarks). Aggregate index, not a
       single-task solve rate (unit=index). Cited by Grok 4.6 blog + Gemini 3.7 Flash card. No Harbor adapter."
   - canonical: apex-swe
@@ -1970,6 +1970,7 @@ benchmarks:
       - FrontierCode 2.0
       - FrontierCode 2.0-AA
       - FrontierCode v2.0
+      - "FrontierCode 2.0.1-AA"
       notes: FrontierCode 2.0 is a rebuilt 132-task suite; its scores are not comparable to FrontierCode
           1.1.
   -   canonical: cve-rediscovery
@@ -2253,3 +2254,30 @@ benchmarks:
       aliases:
       - ExploitGym Hardened
       notes: Hardened ExploitGym variant with stronger mitigations; distinct from standard ExploitGym.
+
+  - canonical: lifeval
+    type: agentic
+    domain: professional
+    aliases: ["LifeVal"]
+
+  - canonical: gdpval-v2
+    type: agentic
+    domain: professional
+    aliases: ["GDPval v2"]
+
+  - canonical: aa-analystagent
+    type: agentic
+    domain: professional
+    aliases: ["AA-AnalystAgent"]
+
+  - canonical: agent-arena-index
+    type: agentic
+    domain: knowledge
+    aliases: ["Agent Arena Index"]
+
+  - canonical: arena-3d
+    type: agentic
+    domain: multimodal
+    aliases: ["Arena-3D"]
+    notes: "Arena Code Arena 3D leaderboard; distinct from Artificial Analysis AA-3D."
+

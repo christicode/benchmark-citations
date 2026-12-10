@@ -636,6 +636,7 @@ documents:
     container: hf_readme
     default_weight_class: model_card
     url: "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+    alternate_urls: ["https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model"]
     pub_date: "2026-08-10"
   - id: muse-spark-1-2__blog_headliner
     lab: meta
@@ -643,6 +644,7 @@ documents:
     container: blog
     default_weight_class: blog_headliner   # 4 dedicated per-benchmark chart images
     url: "https://developer.meta.com/ai/models/muse-spark/"
+    alternate_urls: ["https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2"]
     pub_date: null                         # dev page carries no publish date; cited by Gemini 3.7 Flash card (<= 2026-08-13)
   # --- 2026-09-08 sweep, Batch 1: new flagships (GPT-6 Astra, Fable 5.1/Mythos 5.1, Gemini 3.8 Flash).
   #     Headline comparison tables read from PRIMARY sources: OpenAI launch blog (full table, text),
@@ -990,3 +992,50 @@ documents:
       default_weight_class: model_card
       url: https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B
       pub_date: '2026-10-29'
+
+  - id: gpt-6-2-astra-sol__blog_headliner
+    lab: openai
+    model: "GPT-6.2 Astra / GPT-6.2 Sol"
+    container: blog
+    default_weight_class: blog_headliner
+    url: https://openai.com/index/introducing-gpt-6-2-astra-sol/
+    pub_date: "2026-11-17"
+    notes: "Launch date from accompanying November 17 system card. Interactive chart values remain pending where unavailable."
+
+  - id: gpt-6-2-astra-sol__system_card
+    lab: openai
+    model: "GPT-6.2 Astra / GPT-6.2 Sol"
+    container: blog
+    default_weight_class: system_card
+    url: https://deploymentsafety.openai.com/gpt-6-2-astra-sol
+    pub_date: "2026-11-17"
+    notes: "Table 19 uses maximum reasoning effort."
+
+  - id: gpt-6-2-chatgpt__system_card
+    lab: openai
+    model: "GPT-6.2 (November 23)"
+    container: blog
+    default_weight_class: system_card
+    url: https://deploymentsafety.openai.com/gpt-6-2-chatgpt
+    pub_date: "2026-11-23"
+    notes: "Table 13 labels the tested ChatGPT model GPT-6.2 Sol (November 23)."
+
+  - id: muse-ember-1-1__blog_headliner
+    lab: meta
+    model: "Muse Ember 1.1"
+    container: blog
+    default_weight_class: model_card
+    url: https://research.meta.ai/blog/muse-ember-1-1
+    notes: "Evaluation methodology: https://research.meta.ai/static/muse-ember-1-1-evaluation-methodology. Developer-page scorecard includes an extra PerceptionBench row."
+    pub_date: "2026-12-08"
+
+  - id: mistral-small-4__blog_headliner
+    lab: mistral
+    model: "Mistral Small 4"
+    container: blog
+    default_weight_class: blog_headliner
+    url: https://mistral.ai/news/mistral-small-4/
+    alternate_urls: ["https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"]
+    pub_date: "2026-03-16"
+    notes: "HF README repeats launch comparison. Image-only values unavailable through accessible source."
+
