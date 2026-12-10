@@ -1,0 +1,27 @@
+doc: gpt-6-2-chatgpt__system_card
+mentions:
+  - raw: "HealthBench Professional"
+    value: 67.3
+    unit: "percent"
+    model_config: "raw score"
+  - raw: "HealthBench Professional length-adjusted"
+    value: 58.4
+    unit: "percent"
+    model_config: "length adjusted"
+  - raw: "MentalHealthBench (overall)"
+    value: 53.31
+    unit: "percent"
+    model_config: "mean across conversations"
+  - raw: "MentalHealthBench (non-acute)"
+    value: 49.43
+    unit: "percent"
+    model_config: "mean across conversations"
+  - raw: "MentalHealthBench (high acuity)"
+    value: 59.56
+    unit: "percent"
+    model_config: "mean across conversations"
+  - raw: "MentalHealthBench (emergent)"
+    value: 56.61
+    unit: "percent"
+    model_config: "mean across conversations"
+

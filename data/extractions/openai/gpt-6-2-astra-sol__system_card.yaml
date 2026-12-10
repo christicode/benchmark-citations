@@ -1,0 +1,63 @@
+doc: gpt-6-2-astra-sol__system_card
+mentions:
+  - raw: "HealthBench Professional"
+    value: 66
+    unit: "percent"
+    model_config: "raw score"
+    model: "GPT-6.2 Astra"
+  - raw: "HealthBench Professional length-adjusted"
+    value: 66.3
+    unit: "percent"
+    model_config: "length adjusted"
+    model: "GPT-6.2 Astra"
+  - raw: "MentalHealthBench (overall)"
+    value: 53.3
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Astra"
+  - raw: "MentalHealthBench (non-acute)"
+    value: 53.4
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Astra"
+  - raw: "MentalHealthBench (high acuity)"
+    value: 56.4
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Astra"
+  - raw: "MentalHealthBench (emergent)"
+    value: 51
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Astra"
+  - raw: "HealthBench Professional"
+    value: 65.5
+    unit: "percent"
+    model_config: "raw score"
+    model: "GPT-6.2 Sol"
+  - raw: "HealthBench Professional length-adjusted"
+    value: 65.9
+    unit: "percent"
+    model_config: "length adjusted"
+    model: "GPT-6.2 Sol"
+  - raw: "MentalHealthBench (overall)"
+    value: 50.9
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Sol"
+  - raw: "MentalHealthBench (non-acute)"
+    value: 49.4
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Sol"
+  - raw: "MentalHealthBench (high acuity)"
+    value: 52.9
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Sol"
+  - raw: "MentalHealthBench (emergent)"
+    value: 52.6
+    unit: "percent"
+    model_config: "mean across conversations"
+    model: "GPT-6.2 Sol"
+
