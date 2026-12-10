@@ -4,7 +4,7 @@ _note: 'MODEL axis for the heatmap. Derived from data/citations.jsonl; release_d
   pub_date (proxy). Override display/release_date in data/models.overrides.yaml. X-axis order: most recent
   on the LEFT; undated models are grouped at the end until a real date is backfilled.'
 schema_version: 1
-count: 88
+count: 87
 undated_needs_backfill: []
 models:
 - id: muse-ember-1-1
@@ -18,17 +18,6 @@ models:
   citations: 14
   docs:
   - https://research.meta.ai/blog/muse-ember-1-1
-- id: gpt-6-2-november-23
-  model: GPT-6.2 (November 23)
-  display: GPT-6.2 (November 23)
-  company: openai
-  company_display: OpenAI
-  company_category: big5
-  release_date: '2026-11-23'
-  release_date_source: derived:min_pub_date
-  citations: 6
-  docs:
-  - https://deploymentsafety.openai.com/gpt-6-2-chatgpt
 - id: gpt-6-2-astra
   model: GPT-6.2 Astra
   display: GPT-6.2 Astra
