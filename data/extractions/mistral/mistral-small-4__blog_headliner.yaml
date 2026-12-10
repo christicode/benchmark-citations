@@ -1,0 +1,10 @@
+doc: mistral-small-4__blog_headliner
+mentions:
+  - raw: "AA-LCR"
+    value: 72
+    unit: "percent"
+    model_config: "reasoning enabled; source reports 0.72 accuracy fraction"
+  - raw: "LiveCodeBench"
+    model_config: "reasoning enabled"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+

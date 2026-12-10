@@ -1,0 +1,61 @@
+doc: muse-ember-1-1__blog_headliner
+mentions:
+  - raw: "Artificial Analysis Intelligence Index v5.0.2"
+    value: 40.8
+    unit: "other"
+    model_config: "max reasoning; cost chart"
+    weight_class: "blog_headliner"
+  - raw: "AutomationBench-AA"
+    value: 42.2
+    unit: "percent"
+    model_config: "max reasoning"
+  - raw: "Agents' Last Exam"
+    value: 66.4
+    unit: "percent"
+    model_config: "max reasoning"
+  - raw: "Personal Superintelligence Index"
+    value: 50.6
+    unit: "other"
+    model_config: "max reasoning"
+  - raw: "Agent Arena Index"
+    value: 1125
+    unit: "other"
+    model_config: "max reasoning; Arena Agent Arena leaderboard snapshot, December 8"
+  - raw: "Terminal-Bench 4.1-AA"
+    value: 54
+    unit: "percent"
+    model_config: "max reasoning; Artificial Analysis; mini-swe-agent; 66 tasks"
+  - raw: "Coding Agent Index-AA"
+    value: 46
+    unit: "other"
+    model_config: "max reasoning; AA Coding Agent Index v2.1; Muse Code"
+  - raw: "FrontierCode 2.0.1-AA"
+    value: 29.7
+    unit: "percent"
+    model_config: "max reasoning; Artificial Analysis private 132-task set"
+  - raw: "Arena-3D"
+    value: 1690
+    unit: "elo"
+    model_config: "max reasoning; Arena Code Arena 3D leaderboard snapshot, December 8"
+  - raw: "GDP.pdf-AA"
+    value: 27.4
+    unit: "percent"
+    model_config: "max reasoning; no tools; extracted text and page images; all-pass"
+  - raw: "OSWorld 2.1"
+    value: 75.7
+    unit: "percent"
+    model_config: "max reasoning; partial; 108 tasks; common internal framework"
+  - raw: "OSWorld 2.1"
+    value: 39.1
+    unit: "percent"
+    model_config: "max reasoning; binary; 108 tasks; common internal framework"
+  - raw: "Vals Index"
+    value: 61.7
+    unit: "other"
+    model_config: "max reasoning"
+  - raw: "PerceptionBench"
+    value: 84.2
+    unit: "percent"
+    model_config: "max reasoning; with tools"
+    methodology: ["Same release table on https://dev.meta.ai/models/muse-ember includes this extra row."]
+

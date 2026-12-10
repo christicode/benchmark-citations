@@ -1,0 +1,74 @@
+doc: gpt-6-2-astra-sol__blog_headliner
+mentions:
+  - raw: "Agents’ Last Exam"
+    model_config: "cost vs accuracy"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "Terminal-Bench-Science 0.1"
+    model_config: "launch chart"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "Artificial Analysis Intelligence Index v5.0.1"
+    model_config: "launch chart"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "Artificial Analysis Intelligence Index v5.0.1"
+    model_config: "launch chart"
+    model: "GPT-6.2 Sol"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "BenchCAD 2.1 Core"
+    model_config: "launch chart"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "BenchCAD 2.1 Core"
+    model_config: "launch chart"
+    model: "GPT-6.2 Sol"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "AutomationBench v1.0.6"
+    model_config: "launch chart"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "AutomationBench v1.0.6"
+    model_config: "launch chart"
+    model: "GPT-6.2 Sol"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "FrontierCode 2.0"
+    model_config: "launch chart"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "FrontierCode 2.0"
+    model_config: "launch chart"
+    model: "GPT-6.2 Sol"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "GDPval v2"
+    model_config: "launch chart"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "GDPval v2"
+    model_config: "launch chart"
+    model: "GPT-6.2 Sol"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "LifeVal"
+    model_config: "launch chart"
+    model: "GPT-6.2 Sol"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "Harvey LAB-AA v1.1"
+    model_config: "strict pass; no material hallucinations"
+    model: "GPT-6.2 Astra"
+    methodology: ["Absolute score not recoverable from accessible primary-source chart/text."]
+  - raw: "AA-AnalystAgent"
+    value: 62.5
+    unit: "percent"
+    model_config: "correct on all five attempts"
+    model: "GPT-6.2 Astra"
+  - raw: "AA-3D"
+    value: 1318
+    unit: "elo"
+    model_config: "human preference"
+    model: "GPT-6.2 Astra"
+  - raw: "AA-3D"
+    value: 1259
+    unit: "elo"
+    model_config: "human preference"
+    model: "GPT-6.2 Sol"
+
