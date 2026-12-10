@@ -1011,15 +1011,6 @@ documents:
     pub_date: "2026-11-17"
     notes: "Table 19 uses maximum reasoning effort."
 
-  - id: gpt-6-2-chatgpt__system_card
-    lab: openai
-    model: "GPT-6.2 (November 23)"
-    container: blog
-    default_weight_class: system_card
-    url: https://deploymentsafety.openai.com/gpt-6-2-chatgpt
-    pub_date: "2026-11-23"
-    notes: "Table 13 labels the tested ChatGPT model GPT-6.2 Sol (November 23)."
-
   - id: muse-ember-1-1__blog_headliner
     lab: meta
     model: "Muse Ember 1.1"
@@ -1038,4 +1029,3 @@ documents:
     alternate_urls: ["https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"]
     pub_date: "2026-03-16"
     notes: "HF README repeats launch comparison. Image-only values unavailable through accessible source."
-
