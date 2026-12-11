@@ -1,0 +1,64 @@
+doc: gpt-6-3-astra__blog_headliner
+mentions:
+  - raw: "Vals Index v2.3"
+    value: 71.7
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "AA Intelligence Index v5.0.2"
+    value: 64
+    unit: "other"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "Terminal-Bench 4.1"
+    value: 67.3
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+    weight_class: "blog_headliner"
+  - raw: "FrontierCode-AA 2.0"
+    value: 48.4
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "Vals Code Migration v1.1"
+    value: 89.6
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+    weight_class: "blog_headliner"
+  - raw: "Terminal-Bench-Science 0.1"
+    value: 78.9
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "Harvey Legal Agent Benchmark-AA v1.1"
+    value: 17.5
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "Julius DeepFinance"
+    value: 64.7
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "Data Science (internal)"
+    value: 51
+    unit: "percent"
+    model_config: "launch comparison table; model configuration not specified in table"
+  - raw: "LVBench"
+    model_config: "long-video comprehension chart"
+    weight_class: "blog_headliner"
+    methodology: ["Absolute chart value not available in accessible primary-source text."]
+  - raw: "Mathematical research problems (internal)"
+    value: 67.3
+    unit: "percent"
+    model_config: "max effort"
+    weight_class: "blog_headliner"
+  - raw: "Mathematical research problems (internal)"
+    value: 78.5
+    unit: "percent"
+    model_config: "persistent mode; up to 24 hours"
+    weight_class: "blog_headliner"
+  - raw: "KernelGen 1P"
+    value: 60.8
+    unit: "percent"
+    model_config: "max effort"
+    weight_class: "blog_headliner"
+  - raw: "KernelGen 1P"
+    value: 76.5
+    unit: "percent"
+    model_config: "persistent mode; up to 24 hours"
+    weight_class: "blog_headliner"
