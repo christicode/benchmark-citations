@@ -1029,3 +1029,20 @@ documents:
     alternate_urls: ["https://huggingface.co/mistralai/Mistral-Small-4-119B-2603"]
     pub_date: "2026-03-16"
     notes: "HF README repeats launch comparison. Image-only values unavailable through accessible source."
+
+  - id: gpt-6-3-astra__blog_headliner
+    lab: openai
+    model: "GPT-6.3 Astra"
+    container: blog
+    default_weight_class: model_card
+    url: https://openai.com/index/introducing-gpt-6-3-astra/
+    pub_date: "2026-12-11"
+
+  - id: gpt-6-3-astra__system_card
+    lab: openai
+    model: "GPT-6.3 Astra"
+    container: blog
+    default_weight_class: system_card
+    url: https://deploymentsafety.openai.com/gpt-6-3-astra
+    alternate_urls: ["https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"]
+    pub_date: "2026-12-11"
