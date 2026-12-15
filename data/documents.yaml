@@ -1046,3 +1046,20 @@ documents:
     url: https://deploymentsafety.openai.com/gpt-6-3-astra
     alternate_urls: ["https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf"]
     pub_date: "2026-12-11"
+
+  - id: deepseek-v4-1-flash-1214__model_card
+    lab: deepseek
+    model: "DeepSeek-V4.1-Flash-1214"
+    container: hf_readme
+    default_weight_class: model_card
+    url: https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214
+    pub_date: "2026-12-14"
+    pub_date_source: "https://api-docs.deepseek.com/updates/#deepseek-v41-flash-1214-update"
+
+  - id: bienenelfe-mini__model_card
+    lab: aleph_alpha
+    model: "Bienenelfe-Mini"
+    container: hf_readme
+    default_weight_class: model_card
+    url: https://huggingface.co/Aleph-Alpha/Bienenelfe-Mini
+    pub_date: "2026-12-12"

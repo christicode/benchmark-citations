@@ -2299,3 +2299,9 @@ benchmarks:
     domain: math
     aliases: ["Mathematical research problems (internal)"]
     notes: "Descriptive label for the unnamed internal set in GPT-6.3 launch; not merged with FrontierMath."
+
+  - canonical: thu-researchmath
+    type: chat
+    domain: math
+    aliases: ["THU-ResearchMath"]
+    notes: "Tsinghua University private set of 65 research-level mathematics problems."
