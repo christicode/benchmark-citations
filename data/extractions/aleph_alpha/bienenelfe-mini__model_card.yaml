@@ -1,0 +1,130 @@
+doc: bienenelfe-mini__model_card
+mentions:
+  - raw: "GPQA Diamond"
+    value: 73.9
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; EN"
+  - raw: "GPQA Diamond"
+    value: 70.1
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; DE"
+  - raw: "HLE-Diamond"
+    value: 5.4
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; EN"
+  - raw: "HLE"
+    value: 11.1
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; DE"
+  - raw: "AIME 2025"
+    value: 82.1
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; EN"
+  - raw: "AIME 2025"
+    value: 72.3
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; DE"
+  - raw: "AIME 2026"
+    value: 86.9
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; EN"
+  - raw: "AIME 2026"
+    value: 80.8
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; DE"
+  - raw: "Tau2-Bench"
+    value: 82.5
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Telecom"
+  - raw: "Tau2-Bench"
+    value: 64.6
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Retail"
+  - raw: "Tau2-Bench"
+    value: 63.3
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Airline"
+  - raw: "Tau3-Banking"
+    value: 20.9
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Banking"
+  - raw: "BrowseComp"
+    value: 20
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "BFCL V4"
+    value: 59
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; overall"
+  - raw: "TerminalBench 2.1"
+    value: 18
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "LiveCodeBench v6"
+    value: 76.5
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "SciCode"
+    value: 31.6
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; sub-step"
+  - raw: "SWE-Bench Verified"
+    value: 57.8
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "BenchCAD"
+    value: 74
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Code Edit; text-only"
+  - raw: "BenchCAD"
+    value: 76.1
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Code QA; text-only"
+  - raw: "IFBench"
+    value: 75.3
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; loose prompt"
+  - raw: "SQuAD"
+    value: 19.5
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; M/A Grounding Score"
+  - raw: "SQuAD"
+    value: 86.1
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; Utility Accuracy"
+  - raw: "FRAMES"
+    value: 71.6
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "SealQA"
+    value: 65
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; overall"
+  - raw: "MuSiQue"
+    value: 78
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; EN; agentic retrieval"
+  - raw: "BrowseComp-Plus"
+    value: 31.9
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; dense"
+  - raw: "AA-LCR"
+    value: 44.3
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "GraphWalks"
+    value: 43.7
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; ≤128k"
+  - raw: "LongBench Pro"
+    value: 49.8
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column"
+  - raw: "AA-Omniscience"
+    value: 13.8
+    unit: percent
+    model_config: "Bienenelfe-Mini main comparison column; accuracy"
+  - raw: "AA-Omniscience"
+    value: -18
+    unit: other
+    model_config: "Bienenelfe-Mini main comparison column; index"
