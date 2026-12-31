@@ -1,0 +1,46 @@
+doc: gpt-6-3-astra__system_card
+mentions:
+  - raw: "HealthBench Professional"
+    value: 68.2
+    unit: "percent"
+    model_config: "max effort; unadjusted rubric score"
+  - raw: "HealthBench Professional length-adjusted"
+    value: 65.3
+    unit: "percent"
+    model_config: "max effort; visible response length adjustment"
+  - raw: "MentalHealthBench (overall)"
+    value: 56
+    unit: "percent"
+    model_config: "max effort; mean task-level score"
+  - raw: "MentalHealthBench (non-acute)"
+    value: 54.2
+    unit: "percent"
+    model_config: "max effort; mean task-level score"
+  - raw: "MentalHealthBench (high acuity)"
+    value: 57.8
+    unit: "percent"
+    model_config: "max effort; mean task-level score"
+  - raw: "MentalHealthBench (emergent)"
+    value: 58
+    unit: "percent"
+    model_config: "max effort; mean task-level score"
+  - raw: "Internal Research Debugging"
+    value: 82.58
+    unit: "percent"
+    model_config: "Table 5; mean rubric score; best reported configuration"
+  - raw: "KernelGen 1P"
+    value: 90.04
+    unit: "percent"
+    model_config: "Table 5; mean rubric score; best reported configuration"
+  - raw: "NanoGPT"
+    value: 89.43
+    unit: "percent"
+    model_config: "Table 5; mean share of baseline time saved; best reported configuration"
+  - raw: "PostTrainBench Lite"
+    value: 73.22
+    unit: "percent"
+    model_config: "Table 5; mean share of performance gap closed; best reported configuration"
+  - raw: "MLE-Bench Revised"
+    value: 97.54
+    unit: "other"
+    model_config: "Table 5; mean reference percentile; best reported configuration"

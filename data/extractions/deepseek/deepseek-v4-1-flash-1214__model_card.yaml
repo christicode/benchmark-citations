@@ -1,0 +1,22 @@
+doc: deepseek-v4-1-flash-1214__model_card
+mentions:
+  - raw: "Terminal-Bench 4.1"
+    value: 61.1
+    unit: percent
+    model_config: "Terminal-Bench 4.1; Claude Code harness"
+  - raw: "Terminal-Bench Science 0.1"
+    value: 46.5
+    unit: percent
+    model_config: "0.1; model-card table"
+  - raw: "SWE-sweep"
+    value: 13.1
+    unit: percent
+    model_config: "Claude Code harness"
+  - raw: "OSWorld 2.1"
+    value: 83.3
+    unit: percent
+    model_config: "official offline subset; 82 tasks"
+  - raw: "THU-ResearchMath"
+    value: 65.7
+    unit: percent
+    model_config: "private 65-problem evaluation"
